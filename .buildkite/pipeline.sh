@@ -7,7 +7,7 @@ set -eu
 # failing one, which would fail every build.
 cat <<'YAML'
 agents:
-  queue: aviator-ci-local
+  queue: aviator-ci
 steps:
   - label: "flaky_demo"
     command: "./pytest_single.sh flaky_demo"
