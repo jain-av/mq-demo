@@ -1,2 +1,2 @@
 verification mode test
-a1 045f84b paid out manual only
+a1 045f84b manual only
