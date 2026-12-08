@@ -1,2 +1,2 @@
 verification mode test
-a2 b673d15 no attribution
+a1 0e90597 paid out manual only
