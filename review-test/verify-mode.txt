@@ -1,2 +1,2 @@
 verification mode test
-automatic baseline
+manual only events
