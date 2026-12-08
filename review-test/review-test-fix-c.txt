@@ -1,2 +1,2 @@
 verification mode test
-a1 d402c60 manual only
+a1 d402c60 off
