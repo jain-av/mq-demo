@@ -1,2 +1,2 @@
 verification mode test
-a2 703695c errored run failing check
+a2 703695c no attribution
