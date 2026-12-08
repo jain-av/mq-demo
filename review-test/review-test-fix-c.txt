@@ -1,2 +1,2 @@
 verification mode test
-a2 2002828 no attribution
+a1 d402c60 paid out manual only
