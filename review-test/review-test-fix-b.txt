@@ -1,2 +1,2 @@
 verification mode test
-a1 free out manual only
+a1 manual only
