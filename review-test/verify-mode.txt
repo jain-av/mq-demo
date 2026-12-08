@@ -1,2 +1,2 @@
 verification mode test
-manual only events
+off events
