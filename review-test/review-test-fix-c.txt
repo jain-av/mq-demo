@@ -1,2 +1,2 @@
 verification mode test
-a1 d402c60 paid out manual only
+a1 d402c60 manual only
