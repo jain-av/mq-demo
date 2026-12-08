@@ -1,2 +1,2 @@
 verification mode test
-a1 a7d1dc6 off
+a2 a77624c free out of runs
