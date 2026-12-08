@@ -1,2 +1,2 @@
 verification mode test
-a1 cc7dda0 paid out manual only
+a1 cc7dda0 manual only
