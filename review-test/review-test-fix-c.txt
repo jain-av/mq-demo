@@ -1,2 +1,2 @@
 verification mode test
-a1 off
+a2 free out of runs
