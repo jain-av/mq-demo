@@ -1,2 +1,2 @@
 verification mode test
-a1 c93e0b0 paid out manual only
+a1 c93e0b0 manual only
