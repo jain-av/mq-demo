@@ -1,2 +1,2 @@
 verification mode test
-a1 af36e8f no owner off
+a1 af36e8f no owner manual only
