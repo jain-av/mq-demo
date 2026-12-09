@@ -1,2 +1,2 @@
 verification mode test
-a2 0996048 no attribution
+a2 0996048 off check
