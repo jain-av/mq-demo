@@ -1,2 +1,2 @@
 verification mode test
-a2 961be4a no owner off
+a2 961be4a no owner manual only
