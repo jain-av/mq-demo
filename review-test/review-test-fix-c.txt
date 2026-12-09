@@ -1,2 +1,2 @@
 verification mode test
-a2 cd0d49a scale out of runs
+a1 020f570 paid out manual only
