@@ -1,2 +1,2 @@
 verification mode test
-a1 020f570 no owner manual only
+a1 020f570 no owner automatic
