@@ -1,2 +1,2 @@
 verification mode test
-a1 a810de9 no owner off
+a1 a810de9 no owner manual only
