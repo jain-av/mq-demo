@@ -1,2 +1,2 @@
 verification mode test
-a1 664dc4b paid out manual only
+a1 664dc4b manual only
