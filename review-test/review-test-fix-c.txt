@@ -1,2 +1,2 @@
 verification mode test
-a2 961be4a errored run failing check
+a2 961be4a no attribution
