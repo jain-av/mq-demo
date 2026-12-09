@@ -1,2 +1,2 @@
 verification mode test
-a1 af36e8f manual only
+a1 af36e8f off
