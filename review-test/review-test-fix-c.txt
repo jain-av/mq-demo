@@ -1,2 +1,2 @@
 verification mode test
-a2 0996048 paid out of runs
+a2 0996048 run check on top
