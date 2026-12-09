@@ -1,2 +1,2 @@
 verification mode test
-a2 cd0d49a errored run failing check
+a2 cd0d49a no attribution
