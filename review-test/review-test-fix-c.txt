@@ -1,2 +1,2 @@
 verification mode test
-a2 a77624c no attribution
+a1 a810de9 paid out manual only
