@@ -1,2 +1,2 @@
 verification mode test
-a1 a810de9 paid out manual only
+a1 a810de9 manual only
