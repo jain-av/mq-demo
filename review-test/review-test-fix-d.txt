@@ -1,2 +1,2 @@
 verification mode test
-a1 664dc4b no owner automatic
+a2 cd0d49a no owner off
