@@ -1,2 +1,2 @@
 verification mode test
-a2 9dd75df no owner manual only
+a2 9dd75df no owner automatic
