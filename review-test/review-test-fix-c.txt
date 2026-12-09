@@ -1,2 +1,2 @@
 verification mode test
-a1 ab55f76 manual only
+a1 ab55f76 off
