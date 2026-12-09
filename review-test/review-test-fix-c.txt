@@ -1,2 +1,2 @@
 verification mode test
-a2 0996048 run check on top
+a2 0996048 errored run failing check
