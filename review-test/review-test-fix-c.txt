@@ -1,2 +1,2 @@
 verification mode test
-a2 7719e37 off check
+a1 664dc4b paid out manual only
