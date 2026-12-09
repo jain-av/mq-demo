@@ -1,2 +1,2 @@
 verification mode test
-a2 0996048 off check
+a1 ab55f76 paid out manual only
