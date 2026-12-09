@@ -1,2 +1,2 @@
 verification mode test
-a1 020f570 no owner automatic
+a2 9dd75df no owner off
