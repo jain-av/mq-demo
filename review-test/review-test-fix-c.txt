@@ -1,2 +1,2 @@
 verification mode test
-a1 a477312 manual only
+a1 a477312 off
