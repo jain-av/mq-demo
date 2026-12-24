@@ -1,0 +1,4 @@
+verify:
+  previews:
+    - name: web
+      port: 3000
