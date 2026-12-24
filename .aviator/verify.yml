@@ -1,0 +1,5 @@
+verify:
+  preview:
+    - name: web
+      dockerfile: .aviator/preview/Dockerfile
+      port: 3000
